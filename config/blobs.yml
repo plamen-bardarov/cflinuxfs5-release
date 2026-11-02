@@ -1,1 +1,162 @@
-
+golang-1-linux/go.linux-amd64.tar.gz:
+  size: 19
+  sha: sha256:b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793
+rootfs/cflinuxfs5-0.13.0-beta.tar.gz:
+  size: 483060150
+  sha: sha256:70d388ee0d28570ea9a4f22350242b43951614433384cbb1bd88a63c70ec256e
+rootfs/cflinuxfs5-0.14.0-beta.tar.gz:
+  size: 483089051
+  sha: sha256:3e13c1c83d4b788f3a554511ca6f2935cc5efe8c7328098ed772cbbcfda8f085
+rootfs/cflinuxfs5-0.15.0-beta.tar.gz:
+  size: 483081828
+  sha: sha256:3b11318f3e4d33e060d184d97da8b34747ff41bc568b474e2d25b9b7ae283071
+rootfs/cflinuxfs5-0.16.0-beta.tar.gz:
+  size: 483131737
+  sha: sha256:bf9e30b9027e15ae1d5e6a2132a7e34b880da5c02649f9c20ceaa8f41f0277ef
+rootfs/cflinuxfs5-0.17.0-beta.tar.gz:
+  size: 483120865
+  sha: sha256:01b600eccf937e27eaf332715b7f064ac2c3606761fc327683c8959ecfd8c40e
+rootfs/cflinuxfs5-0.18.0-beta.tar.gz:
+  size: 483122918
+  sha: sha256:6fb0b39dbeee7cec69e2c39cb44d4737fc2bb91270ded3836aa3d8fe98591da4
+rootfs/cflinuxfs5-0.19.0-beta.tar.gz:
+  size: 483118128
+  sha: sha256:d598c534ef2faa25021f021c2adccfbad95ada87271f230852ac07fef7b0d0b9
+rootfs/cflinuxfs5-0.20.0-beta.tar.gz:
+  size: 483140648
+  sha: sha256:44a3829ff7ea43e88df5ce3f2befb811ab1aa15efec8d13221463685acccf5db
+rootfs/cflinuxfs5-0.21.0-beta.tar.gz:
+  size: 483138936
+  sha: sha256:2cb6dc524954f933b234844ba27b1dc735906cfd370863aaa427d20f54bfc272
+rootfs/cflinuxfs5-0.22.0-beta.tar.gz:
+  size: 483158041
+  sha: sha256:0e3a00f1c1a831a7924fdc3ebb4992d30a4ac4b187601dae508812df963d549e
+rootfs/cflinuxfs5-0.23.0-beta.tar.gz:
+  size: 483167968
+  sha: sha256:319d00d4c3732f29ebd0a19499a27f59a7da6a94aa871dfe6a7f66c15e35fafb
+rootfs/cflinuxfs5-0.24.0-beta.tar.gz:
+  size: 483173403
+  sha: sha256:6bd03fc740316fe767afd7fe4347327b6c3cb163fd0271607d7b49977f1b28f2
+rootfs/cflinuxfs5-0.25.0-beta.tar.gz:
+  size: 483204305
+  sha: sha256:5c45066d6528d66e583c2bd7fc08cb301c068be9fb4a8cbd72ec865792264c42
+rootfs/cflinuxfs5-0.26.0-beta.tar.gz:
+  size: 483216182
+  sha: sha256:dbc698189a34637a4d8d0f760f48412bb7248043a8b76509f5086caff5701444
+rootfs/cflinuxfs5-0.27.0-beta.tar.gz:
+  size: 483223136
+  sha: sha256:0b72feac7c67f300c511fedf92637ea73d9062b9f9e57f6a46823c5fdea91b10
+rootfs/cflinuxfs5-0.28.0-beta.tar.gz:
+  size: 483217483
+  sha: sha256:b2ae64b682bc2588721998a1c441518953863bff6db2adcc708c4fee6948f153
+rootfs/cflinuxfs5-0.29.0-beta.tar.gz:
+  size: 483241777
+  sha: sha256:fa90f2b27afe48ce5ffba63847470d2be01163cb2fcbaaf49feb6f8372a661c9
+rootfs/cflinuxfs5-0.30.0-beta.tar.gz:
+  size: 483252806
+  sha: sha256:edde0b7ff15cb7fd03de0c05ab92a189b1de5fbd22403d5e6965d3000aff7e9d
+rootfs/cflinuxfs5-0.31.0-beta.tar.gz:
+  size: 483274997
+  sha: sha256:25502b375447300e7b6e1177f6e1c6067d756ff38282a9996f4db3202d01de87
+rootfs/cflinuxfs5-0.32.0-beta.tar.gz:
+  size: 481026719
+  sha: sha256:9291e0311123da2d662d9bd9f9fc17119fe290da5046430fa5f67bf96f47bdf5
+rootfs/cflinuxfs5-0.33.0-beta.tar.gz:
+  size: 481035614
+  sha: sha256:852ffab34b1ad76f80ce80a0b936da6d78139a818760dadf3d545c7e1a6d54c0
+rootfs/cflinuxfs5-0.34.0-beta.tar.gz:
+  size: 481018011
+  sha: sha256:17465cec19bff4ffd1d10e783deba5e09f49d71506c32ac26010450f0d01ad11
+rootfs/cflinuxfs5-0.35.0-beta.tar.gz:
+  size: 481042958
+  sha: sha256:494e4d60bf61d5672bb99f27e2d2b58a981d8dee804925ed0b49321319bb7fd9
+rootfs/cflinuxfs5-0.36.0-beta.tar.gz:
+  size: 481037555
+  sha: sha256:7dcebf5e37caf29e146bddeb7b044165a6aaf4266f23a4bc96a637d11651ef9b
+rootfs/cflinuxfs5-0.37.0-beta.tar.gz:
+  size: 481041253
+  sha: sha256:5245e4cecfa5cb39385a07b220ee0275560820df155bfeaf4a2da9abfe8d0c92
+rootfs/cflinuxfs5-0.38.0-beta.tar.gz:
+  size: 481046512
+  sha: sha256:a87a1db1e2bbf18df9e6adf964425af66e5f6a05a917aa88aa83ee7f26c015c7
+rootfs/cflinuxfs5-0.39.0-beta.tar.gz:
+  size: 481087983
+  sha: sha256:86e8ef01bccd71e2f2c14e2a4e3524ebca02bd6cdb5f92aa9f3e5c6c50b5f6a5
+rootfs/cflinuxfs5-0.40.0.tar.gz:
+  size: 481075119
+  sha: sha256:a23ab53cdb4ae5c9c99ff51ffd60bcd417e76774bb57230dfa813bdd1337983f
+rootfs/cflinuxfs5-0.41.0.tar.gz:
+  size: 481083170
+  sha: sha256:7cfe6afc3518c852a2c71b4d613dbbdf2441bd930d53a0f12b9cc36a413ab705
+rootfs/cflinuxfs5-0.42.0.tar.gz:
+  size: 481132063
+  sha: sha256:4716a89bf7c377e69e38b3fc76fdb3ae8966767a6f869b11b1cae6ee90bdec3a
+rootfs/cflinuxfs5-0.43.0.tar.gz:
+  size: 481181542
+  sha: sha256:9f7812f28415adba0bd115b1ecd547cb158bef0f3d0ef7e984b10c32fac3d1d0
+rootfs/cflinuxfs5-0.44.0.tar.gz:
+  size: 481241985
+  sha: sha256:b4462cee3c5ae6519359ce45a75d0c1c1415e72aee41915145f6a495df324c09
+rootfs/cflinuxfs5-0.45.0.tar.gz:
+  size: 481260403
+  sha: sha256:fc0ec3f3837bfd75f680b66894f195cef1be97ac2d93f638f426d47c02db831f
+rootfs/cflinuxfs5-0.46.0.tar.gz:
+  size: 481270018
+  sha: sha256:fe3c3aba4a7216f9bdab8afa4aa83dd2cf79e5583ac4381e631936ed9dc8d135
+rootfs/cflinuxfs5-0.47.0.tar.gz:
+  size: 481292685
+  sha: sha256:8ffab6d44d399c30732fc1a7cf9b0dc178790e4ebcfeb7f74c904e0ca2822093
+rootfs/cflinuxfs5-0.48.0.tar.gz:
+  size: 481290155
+  sha: sha256:b82999b4af999e70b6e79defa56d485925efd7fe026abc1cb83c881fc07036b7
+rootfs/cflinuxfs5-0.49.0.tar.gz:
+  size: 481292825
+  sha: sha256:6393620953c4b57767df6fd21d4105bb51987842039e984d95d4f653a2078c4f
+rootfs/cflinuxfs5-0.50.0.tar.gz:
+  size: 481289375
+  sha: sha256:e73dfb4492c3edd2b494b5c25ab7ae166bbe91badd00a504ca7fc893ffee476b
+rootfs/cflinuxfs5-0.51.0.tar.gz:
+  size: 481292016
+  sha: sha256:51228aef3a44edf96a6ac0ba730248f6ab8a391f2ec5bcfb5a1b533c947bb403
+rootfs/cflinuxfs5-0.52.0.tar.gz:
+  size: 481388730
+  sha: sha256:6d23d42a397881c7fa83ecf501463f5f4bf11fc9cf3128321403fcfa82cb357f
+rootfs/cflinuxfs5-0.53.0.tar.gz:
+  size: 481394376
+  sha: sha256:22c08ce2b5b65a55d964023bcc95b95d90dcd7b504f37f8d112bffa8b3a42550
+rootfs/cflinuxfs5-0.54.0.tar.gz:
+  size: 482112241
+  sha: sha256:37512b9a1f68b9dfd0b2d14ea3dfa8758dac55e041f126db205fedcff3a370e6
+rootfs/cflinuxfs5-0.55.0.tar.gz:
+  size: 482123344
+  sha: sha256:f6833d3ab5f3bd478e710006fa34e1c7e8059d9806cdaa5ccb3423549f00b016
+rootfs/cflinuxfs5-0.56.0.tar.gz:
+  size: 482117701
+  sha: sha256:79b09ae4056d4ba1d2eddfb571c3af8dc60bc7fe2795f773271060e854e97bc5
+rootfs/cflinuxfs5-0.57.0.tar.gz:
+  size: 482123313
+  sha: sha256:3bfcb36b5d99ac3ddb03cb38eac3751e98c4a8d34eb4974d559d9c5ef41c107c
+rootfs/cflinuxfs5-0.58.0.tar.gz:
+  size: 482140794
+  sha: sha256:fae1dbb6a78018027026c22251b0deb7bb5877296f631363fba7da8b09c459ec
+rootfs/cflinuxfs5-0.59.0.tar.gz:
+  size: 482126130
+  sha: sha256:54782e01116565f82fe1a61bdf8f4133ef4639dc95965078b2e650fb74fc472d
+rootfs/cflinuxfs5-0.60.0.tar.gz:
+  size: 482128340
+  sha: sha256:92e461653712a02cceb76c68476448039a6f6fced5021aa177cb6bc43225a2a8
+rootfs/cflinuxfs5-0.61.0.tar.gz:
+  size: 482122579
+  sha: sha256:d5b8d64182a516bad542b848b9623655ef70d7f6d9584a8aab000eaac040613f
+rootfs/cflinuxfs5-0.62.0.tar.gz:
+  size: 482134349
+  sha: sha256:896cfd4dc8edbd44d7bb147adff25e2a64f2b5c306b0599855371291e47249ca
+rootfs/cflinuxfs5-0.63.0.tar.gz:
+  size: 482137988
+  sha: sha256:7026d6e7db77c0c232cff26002da55bfe56b027c446db990481544034625d66b
+rootfs/cflinuxfs5-0.64.0.tar.gz:
+  size: 482141688
+  sha: sha256:e8d7d00b90e732ba79d7d79aa124af8774116dcb2e2c001d4c8b02ef68300b93
+rootfs/cflinuxfs5-0.65.0.tar.gz:
+  size: 482126877
+  sha: sha256:499643f2207973f21c0f8c1c8ffbd065c4863094e42fb980a35ae4cb0a694660

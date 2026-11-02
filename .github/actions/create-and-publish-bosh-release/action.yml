@@ -8,6 +8,10 @@ inputs:
   version:
     description: 'Release version'
     required: true
+  previous_version:
+    description: 'Previous release version to diff against (optional)'
+    required: false
+    default: ''
   release_repo:
     description: 'BOSH release repository'
     required: true
@@ -38,6 +42,11 @@ inputs:
   release_deploy_key:
     description: 'SSH deploy key for release repo'
     required: true
+
+outputs:
+  success:
+    description: 'Indicates if the action ran without issues'
+    value: ${{ steps.set_success.outputs.success }}
 
 runs:
   using: 'composite'
@@ -71,7 +80,6 @@ runs:
         [default]
         aws_access_key_id = $AWS_ACCESS_KEY_ID
         aws_secret_access_key = $AWS_SECRET_ACCESS_KEY
-        aws_session_token = $AWS_SESSION_TOKEN
         EOF
 
     - name: Create final BOSH release
@@ -81,7 +89,7 @@ runs:
         stack: ${{ inputs.stack }}
         bucket_name: ${{ inputs.bucket_name }}
         version: ${{ inputs.version }}
-        release_name: ${{ inputs.stack }}-release
+        release_name: ${{ inputs.stack }}
         release_repo: ${{ inputs.owner }}/${{ inputs.release_repo }}
         go_version: ${{ inputs.go_version }}
         aws_region: ${{ inputs.aws_region }}
@@ -94,7 +102,7 @@ runs:
         version: ${{ inputs.version }}
         bucket_name: ${{ inputs.bucket_name }}
         stack: ${{ inputs.stack }}
-        file: rootfs-artifacts/${{ inputs.stack }}-release-${{ inputs.version }}.tgz
+        file: rootfs-artifacts/${{ inputs.stack }}-${{ inputs.version }}.tgz
 
     - name: Create BOSH release notes
       uses: ./.github/actions/create-bosh-release-notes
@@ -118,5 +126,12 @@ runs:
         bucket_name: ${{ inputs.bucket_name }}
         type: release
         version: ${{ inputs.version }}
+        previous_version: ${{ inputs.previous_version }}
         owner: ${{ inputs.owner }}
         repo: ${{ inputs.release_repo }}
+
+    - name: Set success output
+      id: set_success
+      if: success()
+      shell: bash
+      run: echo "success=true" >> $GITHUB_OUTPUT

@@ -64,6 +64,7 @@ runs:
         repository: ${{ inputs.release_repo }}
         ref: main
         path: ${{ inputs.release_dir }}
+        submodules: recursive
         ssh-key: ${{ inputs.release_deploy_key }}
 
     - name: Checkout bosh-package-golang-release
@@ -97,7 +98,6 @@ runs:
           options:
             bucket_name: ${{ inputs.bucket_name }}
             region: ${{ inputs.aws_region }}
-            prefix: bosh-blobs
             credentials_source: env_or_profile
         EOF
 
@@ -194,7 +194,7 @@ runs:
         FINAL="${{ inputs.final }}"
         
         mkdir -p ../rootfs-artifacts
-        OUTPUT="../rootfs-artifacts/${STACK}-release-${VERSION}.tgz"
+        OUTPUT="../rootfs-artifacts/${STACK}-${VERSION}.tgz"
         
         if [[ "$FINAL" == "true" ]]; then
           echo "Creating FINAL release..."

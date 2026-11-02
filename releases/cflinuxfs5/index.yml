@@ -1,0 +1,108 @@
+builds:
+  065f322a-431c-4bea-4e6a-4c97a140bcb5:
+    version: 0.20.0-beta
+  0803df0d-d30f-4ec3-6c3d-ff8961ede434:
+    version: 0.37.0-beta
+  0c00c176-38c4-4f60-6fe9-91a3402a1b8a:
+    version: 0.46.0
+  15cb4982-2ce7-4c9e-7254-c3c4908c9cfa:
+    version: 0.51.0
+  1af1b1ff-fc41-4a16-54ff-5e29c26b8d22:
+    version: 0.63.0
+  20195104-d105-4cf5-5be2-b1c0eac329ee:
+    version: 0.18.0-beta
+  21715bc7-724a-43a6-4dc0-01ad26989141:
+    version: 0.52.0
+  26090a64-c7f8-4c30-7c0d-5fc39e1d362e:
+    version: 0.50.0
+  28927c7c-3d2a-4914-5d82-3e020ea1f79f:
+    version: 0.39.0-beta
+  28b6604f-da23-40cf-74ed-2a7c519f257c:
+    version: 0.43.0
+  2a3c9e90-94d3-4373-776c-40d75d75a557:
+    version: 0.62.0
+  32e7002c-e67d-491a-672b-ba3250be7783:
+    version: 0.65.0
+  377e08aa-e819-42c5-732f-5c17fd4b9201:
+    version: 0.38.0-beta
+  408d388e-0791-409f-5283-ec4883c354f3:
+    version: 0.21.0-beta
+  46d9c479-639e-4690-52b3-8ec52a17e8e6:
+    version: 0.13.0-beta
+  526c6c7e-a36c-4c73-5858-16bac9710adf:
+    version: 0.32.0-beta
+  56e5fb71-2d4e-445d-7324-505f998fdf66:
+    version: 0.28.0-beta
+  5bd9a76a-d952-468e-4f60-5b06a07df29c:
+    version: 0.29.0-beta
+  65c69e02-0c01-44c4-759f-e41b0d4b9443:
+    version: 0.27.0-beta
+  67c6bd94-f227-4948-527a-09e20c504c67:
+    version: 0.24.0-beta
+  706c572c-1644-4e9e-4127-23d287005714:
+    version: 0.54.0
+  73f688a1-dd7d-4791-74aa-01c4987f9a5e:
+    version: 0.16.0-beta
+  7bf58a7d-8936-4f19-47f5-efd8c84f833c:
+    version: 0.15.0-beta
+  82ccd901-149d-42fd-415c-6d32bd192a8b:
+    version: 0.47.0
+  8bc3b5c8-6db8-4e6a-6ee5-61cd62267522:
+    version: 0.31.0-beta
+  8bf898d3-644a-4c72-552e-3a2f9918af05:
+    version: 0.33.0-beta
+  8df0b3ec-fb47-4b68-63ea-cb8caafbc4ab:
+    version: 0.22.0-beta
+  93e784ef-e11b-4cd0-6adc-9a5746756373:
+    version: 0.45.0
+  97d1db99-4d2b-4612-6278-32e4c573df15:
+    version: 0.23.0-beta
+  9e442dbb-e079-40a6-4be4-671ce705d17e:
+    version: 0.60.0
+  a280fbcd-9e58-477d-5b83-db0425138c17:
+    version: 0.30.0-beta
+  a2e10707-eb85-43d5-5e9d-7a90e4423158:
+    version: 0.64.0
+  a63d3fc4-9e53-4c40-42c7-d9425e47d678:
+    version: 0.35.0-beta
+  a9fcafca-ae87-4f28-4a23-bd42da7d94f1:
+    version: 0.44.0
+  afba156d-feb1-4a6d-560d-6b787d3d82d0:
+    version: 0.58.0
+  b2abcf1b-0157-408f-4789-9d02d97ca2ea:
+    version: 0.14.0-beta
+  b9aa5a07-d2e2-4988-4ab5-33726a802a89:
+    version: 0.17.0-beta
+  bb621447-43af-49c4-77d9-28545e0f4ff9:
+    version: 0.61.0
+  bf7dc25a-a261-41b3-5d87-d8e717eec70f:
+    version: 0.57.0
+  c0610ba4-1053-452d-4ecb-c6aab400572b:
+    version: 0.41.0
+  c2091560-f14b-471f-5685-1c6fa94bc5d8:
+    version: 0.19.0-beta
+  c845e458-fcd8-42a0-617c-742e10742c10:
+    version: 0.49.0
+  db3d6c57-2448-4ee8-4f2e-5584e1085974:
+    version: 0.42.0
+  dcb1f862-da3e-417c-529f-5b66c8377283:
+    version: 0.36.0-beta
+  e9372f18-a1ee-4510-7968-8cd2715959f0:
+    version: 0.25.0-beta
+  f127ca1c-36a6-4c79-7eb3-cc47cbc37ebb:
+    version: 0.56.0
+  f1b44781-6bec-436c-681e-0de8d95a5243:
+    version: 0.55.0
+  f1c50f2d-83b7-4603-5037-05c704dd8d81:
+    version: 0.53.0
+  f42d3736-971f-4923-55bc-74da6655945c:
+    version: 0.40.0
+  f66eae57-1b5f-43a1-51d2-7db981137813:
+    version: 0.48.0
+  f722db1a-07de-430d-4ea5-dea4c307eaa6:
+    version: 0.34.0-beta
+  f835c0a9-3250-462f-5fa4-6fdca846c41e:
+    version: 0.26.0-beta
+  fce9d75b-4303-4eeb-7f67-b3bf61314ee1:
+    version: 0.59.0
+format-version: "2"

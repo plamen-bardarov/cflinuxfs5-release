@@ -17,13 +17,13 @@ inputs:
   bbl_state_branch:
     description: 'Branch of the bbl state repo'
     required: false
-    default: main
+    default: master
   bbl_state_deploy_key:
     description: 'SSH deploy key for BBL state repo'
     required: true
   ops_file_repo:
     description: 'Git repo conataining the ops file'
-    required: true
+    required: false
   ops_file:
     description: 'use cflinuxfs ops file'
     default: "ops-file/use-{your-cflinuxfs-version}.yml"
@@ -54,19 +54,30 @@ runs:
         ssh-key: ${{ inputs.bbl_state_deploy_key }}
         path: bbl-state
 
+    - name: Resolve latest cf-deployment release
+      id: cfdep
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        # Track the latest cf-deployment release instead of a static pin.
+        # The old "Duplicate release name 'cflinuxfs5'" break was caused by the
+        # pre-01a3ca906 ops-file that *added* cflinuxfs5; use-cflinuxfs5.yml is
+        # now replace-only, so native cflinuxfs5 integration no longer collides.
+        # Use the latest tagged release (not main) to avoid transiently-broken
+        # intermediate commits. Any release >= v60.5 ships routing-release
+        # >= 0.394.0, which fixes the hash-based-routing registration bug.
+        TAG=$(gh release view --repo cloudfoundry/cf-deployment --json tagName --jq .tagName)
+        echo "Latest cf-deployment release: ${TAG}"
+        echo "ref=${TAG}" >> "$GITHUB_OUTPUT"
+
     - name: Checkout cf-deployment
       uses: actions/checkout@v4
       with:
         repository: cloudfoundry/cf-deployment
-        ref: main
+        ref: ${{ steps.cfdep.outputs.ref }}
         path: cf-deployment
-
-    - name: Checkout test ops file repo
-      uses: actions/checkout@v4
-      with:
-        repository: ${{ inputs.ops_file_repo }}
-        ref: main
-        path: ops-file
 
     - name: Setup tools (bosh, bbl)
       shell: bash
@@ -94,8 +105,14 @@ runs:
       run: |
         set -euo pipefail
         BBL_STATE_DIR="bbl-state/${{ inputs.env_name }}"
-        eval "$(bbl print-env --state-dir $BBL_STATE_DIR)"
-        bosh upload-stemcell https://bosh.io/d/stemcells/bosh-google-kvm-ubuntu-noble?v=1.25
+        eval "$(bbl print-env --shell-type posix --state-dir $BBL_STATE_DIR)"
+        NOBLE_VERSION=$(yq '.stemcells[] | select(.os == "ubuntu-noble") | .version' cf-deployment/cf-deployment.yml)
+        if [[ -z "${NOBLE_VERSION}" || "${NOBLE_VERSION}" == "null" ]]; then
+          echo "Failed to determine ubuntu-noble stemcell version from cf-deployment.yml" >&2
+          exit 1
+        fi
+        echo "Uploading ubuntu-noble stemcell version ${NOBLE_VERSION}"
+        bosh upload-stemcell "https://bosh.io/d/stemcells/bosh-google-kvm-ubuntu-noble?v=${NOBLE_VERSION}"
 
     - name: Upload cflinux release
       shell: bash
@@ -104,8 +121,8 @@ runs:
         STACK="${{ inputs.stack }}"
         VERSION="${{ inputs.version }}"
         BBL_STATE_DIR="bbl-state/${{ inputs.env_name }}"
-        eval "$(bbl print-env --state-dir $BBL_STATE_DIR)"
-        bosh upload-release rootfs-artifacts/${STACK}-release-${VERSION}.tgz
+        eval "$(bbl print-env --shell-type posix --state-dir $BBL_STATE_DIR)"
+        bosh upload-release rootfs-artifacts/${STACK}-${VERSION}.tgz
 
     - name: Deploy CF with the new rootfs
       id: deploy
@@ -114,12 +131,11 @@ runs:
         set -euo pipefail
         BBL_STATE_DIR="bbl-state/${{ inputs.env_name }}"
         DOMAIN="${{ inputs.system_domain }}"
-        OPS_FILE="ops-file/${{ inputs.ops_file }}"
-        eval "$(bbl print-env --state-dir $BBL_STATE_DIR)"
+        OPS_FILE=".github/ops/${{ inputs.ops_file }}"
+        eval "$(bbl print-env --shell-type posix --state-dir $BBL_STATE_DIR)"
         
         deploy_cf() {
           bosh -n -d cf deploy cf-deployment/cf-deployment.yml \
-            -o cf-deployment/operations/experimental/use-noble-stemcell.yml \
             -o cf-deployment/operations/use-postgres.yml \
             -o ${OPS_FILE} \
             -v system_domain=${DOMAIN}
